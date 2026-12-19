@@ -1,0 +1,9 @@
+Package: com.homebar.ios9
+Name: HomeBar
+Depends: mobilesubstrate
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Home-Balken wie bei neuen iPhones. Tippen oder hochwischen = Home, Doppeltippen = App-Wechsler.
+Maintainer: HomeBar
+Author: HomeBar
+Section: Tweaks
